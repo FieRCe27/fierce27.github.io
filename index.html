@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yujeong Heo — Animation & Illustration</title>
+<meta name="description" content="Portfolio of Yujeong Heo, animation student and illustrator in Seoul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Work+Sans:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="Yujeong Heo — Animation &amp; Illustration">
+<meta property="og:description" content="Portfolio of Yujeong Heo, animation student and illustrator in Seoul.">
+<meta property="og:type" content="website">
+<link rel="icon" href="doodles/star.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#">Yujeong Heo</a>
+  <nav>
+    <a href="#animation">Animation</a>
+    <a href="#sketchbook">Sketchbook</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <img class="doodle" src="doodles/coffee.svg" alt="" style="width:230px; top:-30px; right:-150px; rotate:12deg">
+    <img class="doodle" src="doodles/sparkles.svg" alt="" style="width:64px; top:70px; left:-90px">
+    <img class="doodle keep" src="doodles/arrow.svg" alt="" style="width:110px; bottom:120px; right:250px; rotate:-6deg">
+
+    <div class="hero-text">
+      <p class="eyebrow">Selected works</p>
+      <h1>Drawing things<br>that <em>move.</em></h1>
+      <p class="lede">I'm an animation student in Seoul who loves drawing characters, animals, and small strange moments.
+        Lately I've been learning 3D and building things with code, too.</p>
+      <div class="hero-links">
+        <a class="btn" href="#animation">Watch my film</a>
+        <a class="btn ghost" href="#sketchbook">Browse sketches</a>
+      </div>
+    </div>
+
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+        <circle cx="100" cy="100" r="92" class="s-outer"/>
+        <circle cx="100" cy="100" r="56" class="s-inner"/>
+        <text><textPath href="#ring">ANIMATION ✦ ILLUSTRATION ✦ SKETCHES ✦ </textPath></text>
+        <text x="100" y="98" class="s-mid">SINCE</text>
+        <text x="100" y="128" class="s-big">2024</text>
+      </svg>
+    </div>
+  </section>
+
+  <section id="animation" class="block">
+    <img class="doodle" src="doodles/star.svg" alt="" style="width:46px; top:70px; left:-80px; rotate:-14deg">
+
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>Animation</h2>
+      <span class="rule"></span>
+    </div>
+
+    <article class="film">
+
+      <div class="screen" data-youtube="https://youtu.be/ckXy9Lc6cAM" data-title="Secret Waltz">
+        <video controls playsinline preload="metadata" poster="works/secret-waltz-poster.webp"></video>
+      </div>
+
+      <div class="film-info">
+        <h3>Secret Waltz</h3>
+        <ul class="meta">
+          <li>2025</li><li>2:33</li><li>2D animation</li><li>Solo project</li>
+        </ul>
+        <p>Emma can't sleep. But someone is waiting under her bed: Tom, a friend made of shadow. While the house is dark, the two of them slip out of her room and dance.</p>
+        <p class="tools"><span>Tools</span> Clip Studio Paint · After Effects · Premiere Pro</p>
+        <p class="tools"><span>Credits</span> Music: "Grasshopper Waltz (New version)" by Enzo Corne<br>Paint help: Park Jisu</p>
+      </div>
+    </article>
+
+    <h3 class="sub">Making of</h3>
+    <div class="process" data-slot="process" data-alt="Making of Secret Waltz">
+      <figure class="card"><div class="ph" data-ratio="4/3" data-seed="11"></div><figcaption><b>1</b> Storyboard</figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/3" data-seed="12"></div><figcaption><b>2</b> Staging</figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/3" data-seed="13"></div><figcaption><b>3</b> Key poses</figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/3" data-seed="14"></div><figcaption><b>4</b> Final frame</figcaption></figure>
+    </div>
+
+    <div class="compare-wrap">
+      <p class="hand">from first sketch to final frame →</p>
+      <div class="compare">
+        <div class="cmp-layer cmp-before" data-slot="before" data-alt="Storyboard sketch of Emma in bed"><div class="ph" data-ratio="16/10" data-seed="41"></div></div>
+        <div class="cmp-layer cmp-after" data-slot="after" data-alt="Final frame of Emma in bed"><div class="ph" data-ratio="16/10" data-seed="42"></div></div>
+        <span class="cmp-label l">Storyboard</span>
+        <span class="cmp-label r">Final</span>
+        <span class="cmp-handle" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare storyboard and final frame">
+      </div>
+    </div>
+
+    <aside class="note">
+      <p class="hand">Looking back —</p>
+      <p>This was my first animated short. If I made it again, I'd tighten the timing in the middle and push the key poses further.</p>
+    </aside>
+  </section>
+
+  <section id="sketchbook" class="block">
+    <img class="doodle" src="doodles/spiral.svg" alt="" style="width:70px; top:60px; right:-96px">
+    <img class="doodle" src="doodles/hatch.svg" alt="" style="width:120px; top:48%; left:-140px; rotate:-80deg">
+
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>Sketchbook</h2>
+      <span class="rule"></span>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-t="paper" role="tab" aria-selected="true">
+        <span class="tab-title">On paper</span><span class="tab-sub">pencil · ink · sketchbook</span>
+      </button>
+      <button class="tab" data-t="digital" role="tab" aria-selected="false">
+        <span class="tab-title">Digital</span><span class="tab-sub">illustration · character design</span>
+      </button>
+    </div>
+
+    <div class="masonry" data-panel="paper">
+      <figure class="card"><div class="ph" data-ratio="3/4" data-seed="1"></div><figcaption>Gesture drawing, 30s poses <span class="yr">2024</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/3" data-seed="3"></div><figcaption>Cats at the café <span class="yr">2025</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="3/5" data-seed="4"></div><figcaption>Hand study <span class="yr">2024</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/5" data-seed="5"></div><figcaption>Subway sketches <span class="yr">2025</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="16/10" data-seed="8"></div><figcaption>Fabric folds <span class="yr">2025</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="2/3" data-seed="9"></div><figcaption>Life drawing <span class="yr">2026</span></figcaption></figure>
+    </div>
+
+    <div class="masonry" data-panel="digital" hidden>
+      <figure class="card"><div class="ph" data-ratio="1/1" data-seed="2"></div><figcaption>Character turnaround <span class="yr">2025</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="3/4" data-seed="6"></div><figcaption>Expression sheet <span class="yr">2026</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="1/1" data-seed="7"></div><figcaption>Octopus, for no reason <span class="yr">2024</span></figcaption></figure>
+      <figure class="card"><div class="ph" data-ratio="4/5" data-seed="15"></div><figcaption>Color rough <span class="yr">2026</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section id="timeline" class="block grid-paper">
+    <img class="doodle" src="doodles/cat.svg" alt="" style="width:78px; top:56px; right:-110px; rotate:6deg">
+
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>Timeline</h2>
+      <span class="rule"></span>
+    </div>
+    <p class="intro">How my drawing has changed, year by year.</p>
+
+    <ol class="tl">
+      <li class="tl-item">
+        <span class="tl-year">2024</span>
+        <div class="tl-body">
+          <h3>Learning to see</h3>
+          <p>My first year studying animation. Back to basics: looking longer, drawing more, and filling sketchbooks.</p>
+          <div class="tl-thumbs" data-slot="tl2024" data-alt="Work from 2024">
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="31"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="32"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="33"></div></figure>
+          </div>
+        </div>
+      </li>
+      <li class="tl-item">
+        <span class="tl-year">2025</span>
+        <div class="tl-body">
+          <h3>First film</h3>
+          <p>Made <i>Secret Waltz</i>, my first animated short, from storyboard to final edit.</p>
+          <div class="tl-thumbs" data-slot="tl2025" data-alt="Work from 2025">
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="34"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="35"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="36"></div></figure>
+          </div>
+        </div>
+      </li>
+      <li class="tl-item">
+        <span class="tl-year">2026</span>
+        <div class="tl-body">
+          <h3>Trying new tools</h3>
+          <p>Designed the characters for a team animation, drew a short webtoon, started learning 3D, and designed Penumbra, my first project built with AI.</p>
+          <div class="tl-thumbs" data-slot="tl2026" data-alt="Work from 2026">
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="37"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="38"></div></figure>
+            <figure class="card"><div class="ph" data-ratio="1/1" data-seed="39"></div></figure>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="projects" class="block">
+    <img class="doodle" src="doodles/sparkles.svg" alt="" style="width:56px; top:64px; left:-84px; rotate:20deg">
+
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>Projects</h2>
+      <span class="rule"></span>
+    </div>
+
+    <article class="team">
+      <div class="project-info">
+        <p class="tag">Team project</p>
+        <h3>Synchro Project</h3>
+        <p class="kicker">Team animation (working title) · character design · 2026</p>
+        <p>Characters and props for an animation I'm making with a team. I designed and drew everything shown here.</p>
+      </div>
+      <div class="team-grid" data-list="team"></div>
+    </article>
+
+    <article class="project">
+
+      <figure class="shot" data-slot="project" data-alt="Design mockup of the Penumbra theme">
+        <div class="shot-bar"><i></i><i></i><i></i></div>
+        <div class="shot-body">screenshot</div>
+      </figure>
+
+      <div class="project-info">
+        <p class="tag">Made with AI</p>
+        <h3>Penumbra</h3>
+        <p class="kicker">Theme for SillyTavern and Marinara Engine · 2026</p>
+        <p>A complete theme that works on two open-source AI front-ends, SillyTavern and Marinara Engine. (A front-end is the screen where people talk with an AI.) I designed the look and feel (layout, color, motion, and every screen), then built it together with Claude Code, an AI coding assistant. The AI wrote most of the code; I directed the design, tested it on PC, phone, and tablet, and decided what stayed and what went. This is my design mockup, shown with my own drawings.</p>
+        <dl class="skills">
+          <dt>My role</dt><dd>Concept, visual design, art direction, testing</dd>
+          <dt>AI's role</dt><dd>Writing and fixing code</dd>
+          <dt>Learned</dt><dd>How to describe a design precisely enough for someone else to build it</dd>
+        </dl>
+      </div>
+    </article>
+  </section>
+
+  <section id="about" class="block about">
+    <img class="doodle" src="doodles/star.svg" alt="" style="width:38px; bottom:90px; right:-70px; rotate:18deg">
+
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>About</h2>
+      <span class="rule"></span>
+    </div>
+
+    <div class="about-grid" data-slot="portrait" data-alt="Self-portrait of Yujeong Heo">
+      <figure class="card portrait"><div class="ph" data-ratio="4/5" data-seed="21"></div><figcaption>Self-portrait</figcaption></figure>
+      <div class="about-text">
+        <p class="big">Hi! I'm a third-year animation student in Seoul.</p>
+        <p>I grew up on Ghibli films and later fell hard for Western animation — Laika, Cartoon Saloon, <i>Arcane</i>. I'm drawn to stories with a little darkness in them, characters with real personality, and animals of every kind.</p>
+        <p>When I'm not drawing, I'm reading, writing short stories, or keeping a dream journal. Next up: getting comfortable in 3D, and making a small game of my own.</p>
+        <dl class="skills">
+          <dt>Drawing</dt><dd>Pencil &amp; ink, Clip Studio Paint, Photoshop</dd>
+          <dt>Animation</dt><dd>After Effects, Premiere Pro</dd>
+          <dt>Learning</dt><dd>Blender, Maya <span class="hand inline">← working on it!</span></dd>
+          <dt>Languages</dt><dd>Korean, English</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="block contact">
+    <img class="doodle keep" src="doodles/arrow.svg" alt="" style="width:100px; top:70px; left:calc(50% - 200px); rotate:8deg">
+    <p class="hand">say hello</p>
+    <a class="mail" href="mailto:yuyunet@naver.com">yuyunet@naver.com</a>
+    <ul class="socials">
+
+      <li><a href="https://www.instagram.com/f13rc3_27/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://x.com/f13rc3_27" target="_blank" rel="noopener">X</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2024—<span class="year"></span> Yujeong Heo</span>
+  <span>All drawings are my own.</span>
+</footer>
+
+<div class="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <div class="lb-body"></div>
+  <p class="lb-cap"></p>
+</div>
+
+<script src="works/works.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
