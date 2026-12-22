@@ -123,15 +123,15 @@
     </div>
 
     <div class="tabs" role="tablist">
-      <button class="tab on" data-t="paper" role="tab" aria-selected="true">
-        <span class="tab-title">On paper</span><span class="tab-sub">pencil · ink · sketchbook</span>
-      </button>
-      <button class="tab" data-t="digital" role="tab" aria-selected="false">
+      <button class="tab on" data-t="digital" role="tab" aria-selected="true">
         <span class="tab-title">Digital</span><span class="tab-sub">illustration · character design</span>
+      </button>
+      <button class="tab" data-t="paper" role="tab" aria-selected="false">
+        <span class="tab-title">On paper</span><span class="tab-sub">pencil · ink · sketchbook</span>
       </button>
     </div>
 
-    <div class="masonry" data-panel="paper">
+    <div class="masonry" data-panel="paper" hidden>
       <figure class="card"><div class="ph" data-ratio="3/4" data-seed="1"></div><figcaption>Gesture drawing, 30s poses <span class="yr">2024</span></figcaption></figure>
       <figure class="card"><div class="ph" data-ratio="4/3" data-seed="3"></div><figcaption>Cats at the café <span class="yr">2025</span></figcaption></figure>
       <figure class="card"><div class="ph" data-ratio="3/5" data-seed="4"></div><figcaption>Hand study <span class="yr">2024</span></figcaption></figure>
@@ -140,7 +140,7 @@
       <figure class="card"><div class="ph" data-ratio="2/3" data-seed="9"></div><figcaption>Life drawing <span class="yr">2026</span></figcaption></figure>
     </div>
 
-    <div class="masonry" data-panel="digital" hidden>
+    <div class="masonry" data-panel="digital">
       <figure class="card"><div class="ph" data-ratio="1/1" data-seed="2"></div><figcaption>Character turnaround <span class="yr">2025</span></figcaption></figure>
       <figure class="card"><div class="ph" data-ratio="3/4" data-seed="6"></div><figcaption>Expression sheet <span class="yr">2026</span></figcaption></figure>
       <figure class="card"><div class="ph" data-ratio="1/1" data-seed="7"></div><figcaption>Octopus, for no reason <span class="yr">2024</span></figcaption></figure>
@@ -247,8 +247,12 @@
       <span class="rule"></span>
     </div>
 
-    <div class="about-grid" data-slot="portrait" data-alt="Self-portrait of Yujeong Heo">
-      <figure class="card portrait"><div class="ph" data-ratio="4/5" data-seed="21"></div><figcaption>Self-portrait</figcaption></figure>
+    <div class="about-grid" data-slot="portrait" data-alt="Photo by Yujeong Heo">
+      <div class="snaps">
+        <figure class="card snap no-cap"><div class="ph" data-ratio="4/3" data-seed="21"></div></figure>
+        <figure class="card snap mid no-cap"><div class="ph" data-ratio="3/4" data-seed="23"></div></figure>
+        <figure class="card snap small"><div class="ph" data-ratio="9/16" data-seed="22"></div><figcaption>Photos I took</figcaption></figure>
+      </div>
       <div class="about-text">
         <p class="big">Hi! I'm a third-year animation student in Seoul.</p>
         <p>I grew up on Ghibli films and later fell hard for Western animation — Laika, Cartoon Saloon, <i>Arcane</i>. I'm drawn to stories with a little darkness in them, characters with real personality, and animals of every kind.</p>
