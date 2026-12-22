@@ -117,6 +117,15 @@ window.WORKS = {
    "year": "2021",
    "caption": "Grr",
    "wide": false
+  },
+  {
+   "src": "works/gen/paper-14-s.webp",
+   "full": "works/gen/paper-14.webp",
+   "w": 900,
+   "h": 330,
+   "year": "2023",
+   "caption": "Comic panel",
+   "wide": true
   }
  ],
  "digital": [
@@ -150,6 +159,15 @@ window.WORKS = {
   {
    "src": "works/gen/digital-04-s.webp",
    "full": "works/gen/digital-04.webp",
+   "w": 636,
+   "h": 900,
+   "year": "2025",
+   "caption": "Character sheet",
+   "wide": false
+  },
+  {
+   "src": "works/gen/digital-05-s.webp",
+   "full": "works/gen/digital-05.webp",
    "w": 900,
    "h": 900,
    "year": "2026",
@@ -157,8 +175,8 @@ window.WORKS = {
    "wide": false
   },
   {
-   "src": "works/gen/digital-05-s.webp",
-   "full": "works/gen/digital-05.webp",
+   "src": "works/gen/digital-06-s.webp",
+   "full": "works/gen/digital-06.webp",
    "w": 900,
    "h": 501,
    "year": "2026",
@@ -166,8 +184,8 @@ window.WORKS = {
    "wide": false
   },
   {
-   "src": "works/gen/digital-06-s.webp",
-   "full": "works/gen/digital-06.webp",
+   "src": "works/gen/digital-07-s.webp",
+   "full": "works/gen/digital-07.webp",
    "w": 638,
    "h": 900,
    "year": "2024",
@@ -175,8 +193,8 @@ window.WORKS = {
    "wide": false
   },
   {
-   "src": "works/gen/digital-07-s.webp",
-   "full": "works/gen/digital-07.webp",
+   "src": "works/gen/digital-08-s.webp",
+   "full": "works/gen/digital-08.webp",
    "w": 643,
    "h": 900,
    "year": "2026",
@@ -184,8 +202,8 @@ window.WORKS = {
    "wide": false
   },
   {
-   "src": "works/gen/digital-08-s.webp",
-   "full": "works/gen/digital-08.webp",
+   "src": "works/gen/digital-09-s.webp",
+   "full": "works/gen/digital-09.webp",
    "w": 900,
    "h": 637,
    "year": "2025",
