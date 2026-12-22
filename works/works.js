@@ -403,6 +403,24 @@ window.WORKS = {
    "src": "works/gen/portrait-01-s.webp",
    "full": "works/gen/portrait-01.webp",
    "w": 900,
+   "h": 675,
+   "year": "",
+   "caption": "",
+   "wide": false
+  },
+  {
+   "src": "works/gen/portrait-02-s.webp",
+   "full": "works/gen/portrait-02.webp",
+   "w": 674,
+   "h": 900,
+   "year": "",
+   "caption": "",
+   "wide": false
+  },
+  {
+   "src": "works/gen/portrait-03-s.webp",
+   "full": "works/gen/portrait-03.webp",
+   "w": 507,
    "h": 900,
    "year": "",
    "caption": "",
