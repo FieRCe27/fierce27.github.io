@@ -126,7 +126,7 @@ window.WORKS = {
    "w": 637,
    "h": 900,
    "year": "2026",
-   "caption": "Overgrown",
+   "caption": "Mighty Super Green",
    "wide": false
   },
   {
